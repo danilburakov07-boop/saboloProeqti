@@ -1,0 +1,22 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #222;
+}
+
+.fps {
+    display: flex;
+    gap: 16px;
+    color: #757575;
+    font-size: 14px;
+}
+
+.fps p {
+    margin: 0;
+    padding: 10px 12px;
+    background-color: #303030;
+    border-radius: 8px;
+}
